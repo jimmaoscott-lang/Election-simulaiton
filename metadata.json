@@ -1,0 +1,5 @@
+{
+  "name": "Interactive USA Map Game",
+  "description": "A clickable SVG map of the United States. Click on a state to select it. This serves as the foundation for a state-based game.",
+  "requestFramePermissions": []
+}
